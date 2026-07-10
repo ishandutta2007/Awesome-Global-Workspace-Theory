@@ -13,7 +13,10 @@ The implementation of attentional workspace routing has transitioned from early 
 
 
 ```mermaid
-[Symbolic Blackboard Networks (1970s)] ───> [Neural GWT Blocks (Shanahan, 2006)] ───> [Perceiver Perceptual Bottlenecks (2021)] ───> [Unified Multi-Agent MCP Enclaves (Present)](Centralised Static Database Chokes)         (Discrete Spiking Workspace Modules)         (Low-Rank Latent Context Compressions)        (Asynchronous Cross-Model Routings)
+flowchart LR
+    A["Symbolic Blackboard Networks (1970s)<br/>(Centralised Static Database Chokes)"] --> B["Neural GWT Blocks (Shanahan, 2006)<br/>(Discrete Spiking Workspace Modules)"]
+    B --> C["Perceiver Perceptual Bottlenecks (2021)<br/>(Low-Rank Latent Context Compressions)"]
+    C --> D["Unified Multi-Agent MCP Enclaves (Present)<br/>(Asynchronous Cross-Model Routings)"]
 ```
 
 *   **The Symbolic Blackboard Network Era (Traditional AI Baseline, ~1970s–1990s)**
@@ -57,7 +60,12 @@ To capture, route, and broadcast multi-modal data streams cleanly without trigge
 
 
 ```mermaid
-The Global Workspace Attentional Loop[Multi-Modal Input Nodes] ───> [Cross-Attention Gating] ───> [Isolate Latent Bottleneck Workspace]│(Execute Deep Reasoning)│▼[Trigger Decentralized Actuation] <── [Global Broadcast Step] <── [Update Shared Register State]
+flowchart TB
+    A["Multi-Modal Input Nodes"] --> B["Cross-Attention Gating"]
+    B --> C["Isolate Latent Bottleneck Workspace"]
+    C -- "Execute Deep Reasoning" --> D["Update Shared Register State"]
+    D --> E["Global Broadcast Step"]
+    E --> F["Trigger Decentralized Actuation"]
 ```
 
 

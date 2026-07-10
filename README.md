@@ -125,3 +125,15 @@ Before updating this repository workspace layout, let me know how you would like
 * I can generate a **Markdown matrix table** tracking the explicit latent bottleneck dimensions, context boundaries, and parameter scales utilized by leading multi-modal foundation models [INDEX: 15, 22].
 * I can write a detailed technical explanation focusing on the **neuroscientific foundations of Global Neuronal Workspace (GNW) theory** and how it correlates with connectionist log-probability entropy calculations.
 
+
+
+##  Star History
+<div align="center">
+<a href="https://www.star-history.com/?repos=ishandutta2007/Awesome-Global-Workspace-Theory&type=date&legend=bottom-right">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ishandutta2007/Awesome-Global-Workspace-Theory&type=date&theme=dark&legend=bottom-right" />
+<source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ishandutta2007/Awesome-Global-Workspace-Theory&type=date&legend=bottom-right" />
+<img alt="Star History Chart" src="https://api.star-history.com/chart?repos=ishandutta2007/Awesome-Global-Workspace-Theory&type=date&legend=bottom-right" />
+</picture>
+</a>
+</div>

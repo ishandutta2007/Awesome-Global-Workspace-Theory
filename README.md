@@ -19,18 +19,13 @@ flowchart LR
     C --> D["Unified Multi-Agent MCP Enclaves (Present)<br/>(Asynchronous Cross-Model Routings)"]
 ```
 
-*   **The Symbolic Blackboard Network Era (Traditional AI Baseline, ~1970s–1990s)**
-    *   *Concept:* The structural predecessor to modern workspace models, popularized by the HEARSAY-II speech recognition system. It implemented a centralized **Blackboard Database**. Independent, hand-crafted expert rule modules monitored this shared memory tier, reading data lines, executing localized modifications, and writing hypotheses back to the board sequentially.
-    *   *Limitation:* Catastrophically memory-bandwidth bound and non-parallelizable. It lacked statistical vector learning, running into severe combinatorial optimization bottlenecks when scaled past narrow data parameters.
-*   **The Connectionist and Spiking Neural GWT Era (Shanahan / Dehaene, ~2006–2018)**
-    *   *Concept:* Translated Baars' psychological blueprint straight into end-to-end differentiable neural matrices. Murray Shanahan (2006) and Stanislas Dehaene (Global Neuronal Workspace model) developed deep neural networks where separate convolutional or recurrent sub-graphs competed via lateral inhibition. A localized bottleneck block of neural cells acted as the central workspace, routing signals based on continuous firing synchronies.
-    *   *Limitation:* Highly fragile to configure, operating mostly over narrow, simulated synthetic environments, which clipped capability scaling curves.
-*   **The Cross-Attention Latent Bottleneck Era (Perceiver / Perceiver IO, ~2021–2024)**
-    *   *Concept:* Perfected global workspace routing for high-volume foundational data streams [INDEX: 1]. Developed by Jaegle et al. (Google DeepMind), the **Perceiver** architecture completely decouples deep network layers from input raw token dimensions. It routes multi-modal input arrays (video patches [INDEX: 5], acoustic waves, text) into a tiny, fixed-size **Latent Bottleneck Array** via cross-attention mechanisms [INDEX: 1, 10].
-    *   *Significance:* This latent bottleneck acts as a true mathematical Global Workspace. Deep transformer blocks process data strictly within this compressed latent core, utilizing a shared workspace dimension to blend multi-sensory features smoothly without hitting quadratic memory barriers ($O(N^2)$) [INDEX: 1].
-*   **The Decentralized Multi-Agent Model Context Protocol Era (Present)**
-    *   *Concept:* The current modern state-of-the-art framework driving long-horizon agentic task scaling. It scales the global workspace principle out of isolated neural hidden layers and straight into decentralized software ecosystems. Popularized by open-standard routing protocols like Anthropic's **Model Context Protocol (MCP)** [INDEX: 12].
-    *   *Significance:* Specialized, heterogeneous frontier models, sandboxed compilers, and corporate vector databases function as the autonomous sub-systems [INDEX: 12, 17]. An enterprise orchestrator agent acts as the central workspace, gathering context strings from tool endpoints, generating a step-by-step thinking monologue [INDEX: 1], and broadcasting targeted functional instructions back to the tool node matrix asynchronously, achieving high AGI task flexibility [INDEX: 12].
+| Name | Year First Used | Paper Link |
+|---|---|---|
+| **The Symbolic Blackboard Network Era** | 1970s | [Paper](https://arxiv.org/abs/cs/0312018) |
+| **The Connectionist and Spiking Neural GWT Era** | 2006 | [Paper](https://doi.org/10.1007/s10458-005-4428-9) |
+| **The Cross-Attention Latent Bottleneck Era** | 2021 | [Paper](https://arxiv.org/abs/2103.03206) |
+| **The Decentralized Multi-Agent Model Context Protocol Era** | 2024 | [Paper](https://www.anthropic.com/news/model-context-protocol) |
+
 
 ---
 
@@ -38,17 +33,12 @@ flowchart LR
 
 GWT architectures are strictly categorized based on the specific mathematical routing layers and data-dependent gating blocks they use to allocate information.
 
-- ### A. Latent Bottleneck Workspaces (Perceiver Class)
-	*   **Mechanism:** Ingests massive multi-megapixel or multi-modal tensor arrays. Instead of executing self-attention over the raw inputs directly, the architecture uses a small, learnable latent matrix ($M \times d$, where $M \ll \text{sequence length } N$) to extract features via cross-attention [INDEX: 1]:
-	    $$\text{Workspace} = \text{CrossAttention}(Q_{\text{latent}}, K_{\text{input}}, V_{\text{input}})$$
-	*   **Pros:** Slashes the computational complexity of long context horizons down to true linear scaling ($O(N \times M)$), acting as a low-cost cross-sensory data broker [INDEX: 1].
+| Name | Year First Used | Paper Link |
+|---|---|---|
+| **Latent Bottleneck Workspaces (Perceiver Class)** | 2021 | [Paper](https://arxiv.org/abs/2103.03206) |
+| **Competitive Gated Workspaces (Sparse MoE Routing)** | 2017 | [Paper](https://arxiv.org/abs/1701.06538) |
+| **Shared Scratchpad Reasoning Workspaces (Thinking Traces)** | 2021 | [Paper](https://arxiv.org/abs/2112.00114) |
 
-- ### B. Competitive Gated Workspaces (Sparse MoE Routing)
-	*   **Mechanism:** Decouples total parameter capacity from active computational token costs [INDEX: 15]. It splits internal Feed-Forward Network (FFN) layers into multiple independent parallel expert blocks [INDEX: 15]. A fast routing gate handles token dispatches: it runs top-$K$ competitive selection loops to allocate inputs exclusively to only 1 or 2 experts, letting a model hold a wide portfolio of specialized sub-systems stably [INDEX: 15].
-
-- ### C. Shared Scratchpad Reasoning Workspaces (Thinking Traces)
-	*   **Mechanism:** Deployed inside advanced reasoning models that scale compute via hidden thinking traces (such as OpenAI's o-series and DeepSeek-R1) [INDEX: 1, 18, 21]. The model allocates test-time compute to write an internal monologue within its context window before outputting final user text [INDEX: 1]. 
-	*   **Pros:** The text scratchpad acts as an active cognitive workspace where self-correction primitives, code compilation results, and alternative mathematical hypotheses cross-pollinate to refine logic on-the-fly [INDEX: 1, 17].
 
 ---
 
@@ -68,12 +58,11 @@ flowchart TB
     E --> F["Trigger Decentralized Actuation"]
 ```
 
+| Name | Year First Used | Paper Link |
+|---|---|---|
+| **Multi-Head Latent Compression Layers (MLA Blocks)** | 2024 | [Paper](https://arxiv.org/abs/2405.04434) |
+| **Copy-on-Write Block Routing** | 2023 | [Paper](https://arxiv.org/abs/2309.06180) |
 
-
-*   **Multi-Head Latent Compression Layers (MLA Blocks)**
-    *   *Profile:* Slashes inference VRAM overheads [INDEX: 18]. Autoregressive token decoding requires caching historical context matrices [INDEX: 22]. MLA mathematically compresses these cache dimensions down into a highly dense, low-rank latent vector *before* memory storage occurs, allowing the global workspace to evaluate lookahead tracks cheaply [INDEX: 18, 22].
-*   **Copy-on-Write Block Routing**
-    *   *Profile:* Memory-efficient branching. When exploring multiple alternative logical or symbolic reasoning tracks inside the workspace concurrently, child branches share identical pointers to the parent memory blocks, allocating fresh physical VRAM slots natively only when a branch writes a distinct token ID [INDEX: 22].
 
 ---
 
@@ -81,23 +70,22 @@ flowchart TB
 
 Deploying large-scale Global Workspace architectures across multi-node high-performance computing setups introduces unique serialization and interconnect bottlenecks.
 
-*   **The Interconnect Network Bandwidth Wall (All-to-All Synchronization)**
-    *   *The Problem:* In competitive expert routing or multi-agent workspace pipelines, tokens and parameters must be constantly shuffled across nodes via `All-to-All` communication primitives to synchronize states [INDEX: 15, 22]. If the underlying cluster network fabrics are slow (e.g., standard ethernet nodes lacking high-speed InfiniBand switches), the communication time required to broadcast the workspace parameters dwarfs tensor compute time, stalling training throughput.
-    *   *Mitigation:* Implementing **Backward Communication Overlapping and Pre-fetching**, forcing the FSDP scheduler to asynchronously stream parameter requests for layer $L-1$ in the background *while* layer $L$ is still calculating its backward gradient derivatives, hiding network latency completely [INDEX: 22].
-*   **The Representation Collapse Deficit (Dead Workspace Channels)**
-    *   *The Problem:* During intensive pre-training of latent bottleneck models, the top-$K$ competitive cross-attention gates can encounter **Routing Collapse**. The routing logic over-fits to a small subset of features early on, continually dispatching all inputs to the same few dimensions while leaving the rest of the workspace variables permanently un-utilized.
-    *   *Mitigation:* Implementing strict **Variance-Covariance Regularization constraints (VICReg structures)** or injecting an explicit auxiliary **Load-Balancing Loss penalty** directly into the gating network to force full, uniform workspace channel utilization.
+| Name | Year First Used | Paper Link |
+|---|---|---|
+| **The Interconnect Network Bandwidth Wall (All-to-All Synchronization)** | 2022 | [Paper](https://arxiv.org/abs/2205.05198) |
+| **The Representation Collapse Deficit (Dead Workspace Channels)** | 2021 | [Paper](https://arxiv.org/abs/2105.04906) |
+
 
 ---
 
 ## 5. Frontier Real-World AI Industrial Applications
 
-*   **Omni-Directional Cross-Sensory Foundation Platforms (GPT-4o / Gemini)**
-    *   *Application:* Processes text strings, visual patch matrices [INDEX: 5], and audio waves concurrently inside a shared attention workspace [INDEX: 1, 10]. The unified latent bottleneck allows cross-sensory interactions to occur instantly, letting advanced conversational assistants analyze real-time video feeds and respond via acoustic speech waves with zero cross-modal translation lag [INDEX: 1].
-*   **Autonomous Software Engineering & Sandbox Repository Maintenance**
-    *   *Application:* Drives automated developer platforms (such as Devin or specialized coding graphs) [INDEX: 12]. The text scratchpad serves as an active cognitive workspace where the model sequences multi-step tool actions: reading file trees, generating patch code scripts, passing data to local bash terminal shells symbolically, and refactoring scripts recursively until all unit tests compile flawlessly [INDEX: 1, 12, 17].
-*   **Multi-Task Autonomous Humanoid Locomotion & Factory Logistics**
-    *   *Application:* Coordinates real-time navigation pipelines for advanced bipedal robotics. Edge computing chipsets process streaming camera video, joint force feedback, and IMU data arrays concurrently, routing sensory streams into a centralized workspace core to execute flexible mechanical tool use and delicate manipulation zero-shot across volatile environments.
+| Name | Year First Used | Paper Link |
+|---|---|---|
+| **Omni-Directional Cross-Sensory Foundation Platforms (GPT-4o / Gemini)** | 2023 | [Paper](https://arxiv.org/abs/2312.11805) |
+| **Autonomous Software Engineering & Sandbox Repository Maintenance** | 2024 | [Paper](https://arxiv.org/abs/2403.08281) |
+| **Multi-Task Autonomous Humanoid Locomotion & Factory Logistics** | 2023 | [Paper](https://arxiv.org/abs/2303.03378) |
+
 
 ---
 

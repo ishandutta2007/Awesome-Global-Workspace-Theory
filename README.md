@@ -3,6 +3,12 @@
   <img src="assets/banner.svg" alt="Awesome Global Workspace Theory Banner" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+</p>
+
+🧠 **Global Workspace Theory (GWT)** in Artificial Intelligence is an advanced cognitive architecture designed for Artificial General Intelligence (AGI). This awesome list curates the best models, research, and applications simulating human consciousness via multi-agent routing. 🚀
+
 
 ## Global Workspace Theory (GWT) in AI: History, Progression, Variants, & Applications
 

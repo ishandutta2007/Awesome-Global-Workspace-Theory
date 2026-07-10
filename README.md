@@ -32,10 +32,10 @@ flowchart LR
 
 | Name | Year First Used | Paper Link |
 |---|---|---|
-| **The Symbolic Blackboard Network Era** | 1970s | [Paper](https://arxiv.org/abs/cs/0312018) |
-| **The Connectionist and Spiking Neural GWT Era** | 2006 | [Paper](https://doi.org/10.1007/s10458-005-4428-9) |
-| **The Cross-Attention Latent Bottleneck Era** | 2021 | [Paper](https://arxiv.org/abs/2103.03206) |
-| **The Decentralized Multi-Agent Model Context Protocol Era** | 2024 | [Paper](https://www.anthropic.com/news/model-context-protocol) |
+| **[The Symbolic Blackboard Network Era](pages/the-symbolic-blackboard-network-era.md)** | 1970s | [Paper](https://arxiv.org/abs/cs/0312018) |
+| **[The Connectionist and Spiking Neural GWT Era](pages/the-connectionist-and-spiking-neural-gwt-era.md)** | 2006 | [Paper](https://doi.org/10.1007/s10458-005-4428-9) |
+| **[The Cross-Attention Latent Bottleneck Era](pages/the-cross-attention-latent-bottleneck-era.md)** | 2021 | [Paper](https://arxiv.org/abs/2103.03206) |
+| **[The Decentralized Multi-Agent Model Context Protocol Era](pages/the-decentralized-multi-agent-model-context-protocol-era.md)** | 2024 | [Paper](https://www.anthropic.com/news/model-context-protocol) |
 
 
 ---
@@ -46,9 +46,9 @@ GWT architectures are strictly categorized based on the specific mathematical ro
 
 | Name | Year First Used | Paper Link |
 |---|---|---|
-| **Latent Bottleneck Workspaces (Perceiver Class)** | 2021 | [Paper](https://arxiv.org/abs/2103.03206) |
-| **Competitive Gated Workspaces (Sparse MoE Routing)** | 2017 | [Paper](https://arxiv.org/abs/1701.06538) |
-| **Shared Scratchpad Reasoning Workspaces (Thinking Traces)** | 2021 | [Paper](https://arxiv.org/abs/2112.00114) |
+| **[Latent Bottleneck Workspaces (Perceiver Class)](pages/latent-bottleneck-workspaces-perceiver-class.md)** | 2021 | [Paper](https://arxiv.org/abs/2103.03206) |
+| **[Competitive Gated Workspaces (Sparse MoE Routing)](pages/competitive-gated-workspaces-sparse-moe-routing.md)** | 2017 | [Paper](https://arxiv.org/abs/1701.06538) |
+| **[Shared Scratchpad Reasoning Workspaces (Thinking Traces)](pages/shared-scratchpad-reasoning-workspaces-thinking-traces.md)** | 2021 | [Paper](https://arxiv.org/abs/2112.00114) |
 
 
 ---
@@ -71,8 +71,8 @@ flowchart TB
 
 | Name | Year First Used | Paper Link |
 |---|---|---|
-| **Multi-Head Latent Compression Layers (MLA Blocks)** | 2024 | [Paper](https://arxiv.org/abs/2405.04434) |
-| **Copy-on-Write Block Routing** | 2023 | [Paper](https://arxiv.org/abs/2309.06180) |
+| **[Multi-Head Latent Compression Layers (MLA Blocks)](pages/multi-head-latent-compression-layers-mla-blocks.md)** | 2024 | [Paper](https://arxiv.org/abs/2405.04434) |
+| **[Copy-on-Write Block Routing](pages/copy-on-write-block-routing.md)** | 2023 | [Paper](https://arxiv.org/abs/2309.06180) |
 
 
 ---
@@ -83,8 +83,8 @@ Deploying large-scale Global Workspace architectures across multi-node high-perf
 
 | Name | Year First Used | Paper Link |
 |---|---|---|
-| **The Interconnect Network Bandwidth Wall (All-to-All Synchronization)** | 2022 | [Paper](https://arxiv.org/abs/2205.05198) |
-| **The Representation Collapse Deficit (Dead Workspace Channels)** | 2021 | [Paper](https://arxiv.org/abs/2105.04906) |
+| **[The Interconnect Network Bandwidth Wall (All-to-All Synchronization)](pages/the-interconnect-network-bandwidth-wall-all-to-all-synchronization.md)** | 2022 | [Paper](https://arxiv.org/abs/2205.05198) |
+| **[The Representation Collapse Deficit (Dead Workspace Channels)](pages/the-representation-collapse-deficit-dead-workspace-channels.md)** | 2021 | [Paper](https://arxiv.org/abs/2105.04906) |
 
 
 ---
@@ -93,9 +93,9 @@ Deploying large-scale Global Workspace architectures across multi-node high-perf
 
 | Name | Year First Used | Paper Link |
 |---|---|---|
-| **Omni-Directional Cross-Sensory Foundation Platforms (GPT-4o / Gemini)** | 2023 | [Paper](https://arxiv.org/abs/2312.11805) |
-| **Autonomous Software Engineering & Sandbox Repository Maintenance** | 2024 | [Paper](https://arxiv.org/abs/2403.08281) |
-| **Multi-Task Autonomous Humanoid Locomotion & Factory Logistics** | 2023 | [Paper](https://arxiv.org/abs/2303.03378) |
+| **[Omni-Directional Cross-Sensory Foundation Platforms (GPT-4o / Gemini)](pages/omni-directional-cross-sensory-foundation-platforms-gpt-4o-gemini.md)** | 2023 | [Paper](https://arxiv.org/abs/2312.11805) |
+| **[Autonomous Software Engineering & Sandbox Repository Maintenance](pages/autonomous-software-engineering-sandbox-repository-maintenance.md)** | 2024 | [Paper](https://arxiv.org/abs/2403.08281) |
+| **[Multi-Task Autonomous Humanoid Locomotion & Factory Logistics](pages/multi-task-autonomous-humanoid-locomotion-factory-logistics.md)** | 2023 | [Paper](https://arxiv.org/abs/2303.03378) |
 
 
 ---

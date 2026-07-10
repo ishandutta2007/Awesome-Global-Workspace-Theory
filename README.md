@@ -1,4 +1,9 @@
-# Awesome-Global-Workspace-Theory
+# 🚀 Awesome-Global-Workspace-Theory 🧠
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Global Workspace Theory Banner" />
+</p>
+
+
 ## Global Workspace Theory (GWT) in AI: History, Progression, Variants, & Applications
 
 **Global Workspace Theory (GWT)** is a cognitive architecture and functional computing paradigm in artificial intelligence designed to mimic the information-sharing, attentional routing, and conscious integration mechanisms of the mammalian brain. Formally conceptualized by cognitive psychologist Bernard Baars in 1988 ("A Cognitive Theory of Consciousness"), GWT models the mind as a decentralized theater: a vast network of specialized, autonomous sub-systems (e.g., sensory parsers, motor controllers, memory lookups) operate concurrently in parallel, isolated from one another. 
